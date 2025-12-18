@@ -1,0 +1,7 @@
+.cache/
+*.log
+*.pid
+*.lock
+rofi/themes/generated/
+polybar/scripts/cache/
+
